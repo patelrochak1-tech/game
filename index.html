@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My GitHub Test Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Hello, I'm Rochak</h1>
+    <p>This is my test website on GitHub.</p>
+    <a href="#about" class="btn">Know More</a>
+  </header>
+
+  <main>
+    <label class="toggle">
+      <input type="checkbox" id="dark-mode"> Dark mode
+    </label>
+
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>I am learning to build websites and use GitHub.</p>
+    </section>
+
+    <section class="card">
+      <h2>My Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>GitHub</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Questions</h2>
+      <details>
+        <summary>Why did I make this site?</summary>
+        <p>To test GitHub and practise HTML and CSS.</p>
+      </details>
+      <details>
+        <summary>What will I add next?</summary>
+        <p>My projects and contact details.</p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Say Hello</h2>
+      <form onsubmit="return false">
+        <input type="text" placeholder="Your name" required>
+        <textarea rows="3" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <p><small>Demo form: messages are not sent anywhere.</small></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with HTML and CSS</p>
+  </footer>
+</body>
+</html>
